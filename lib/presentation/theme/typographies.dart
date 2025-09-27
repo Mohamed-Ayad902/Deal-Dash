@@ -13,102 +13,104 @@ import 'package:flutter/material.dart';
 ///
 /// bodyLarge, bodyMedium, bodySmall
 TextTheme textThemeFor(WindowSize size) {
-// choose between small/compact/medium/large typographies
+  const lato = 'Lato';
+  // choose between small/compact/medium/large typographies
   if (size is WindowSmall) {
     return TextTheme(
-      displayLarge: TextStyle(fontSize: 48, letterSpacing: _adaptiveLetterSpacing(48)),
-      displayMedium: TextStyle(fontSize: 40, letterSpacing: _adaptiveLetterSpacing(40)),
-      displaySmall: TextStyle(fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
+      displayLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 48, letterSpacing: _adaptiveLetterSpacing(48)),
+      displayMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 40, letterSpacing: _adaptiveLetterSpacing(40)),
+      displaySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
 
-      headlineLarge: TextStyle(fontSize: 28, letterSpacing: _adaptiveLetterSpacing(28)),
-      headlineMedium: TextStyle(fontSize: 24, letterSpacing: _adaptiveLetterSpacing(24)),
-      headlineSmall: TextStyle(fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
+      headlineLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 28, letterSpacing: _adaptiveLetterSpacing(28)),
+      headlineMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 24, letterSpacing: _adaptiveLetterSpacing(24)),
+      headlineSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
 
-      titleLarge: TextStyle(fontSize: 23, letterSpacing: _adaptiveLetterSpacing(23)),
-      titleMedium: TextStyle(fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
-      titleSmall: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      titleLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 23, letterSpacing: _adaptiveLetterSpacing(23)),
+      titleMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
+      titleSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
 
-      labelLarge: TextStyle(fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
-      labelMedium: TextStyle(fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
-      labelSmall: TextStyle(fontSize: 10, letterSpacing: _adaptiveLetterSpacing(10)),
+      labelLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
+      labelMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
+      labelSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 10, letterSpacing: _adaptiveLetterSpacing(10)),
 
-      bodyLarge: TextStyle(fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
-      bodyMedium: TextStyle(fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
-      bodySmall: TextStyle(fontSize: 10, letterSpacing: _adaptiveLetterSpacing(10)),
+      bodyLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
+      bodyMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
+      bodySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 10, letterSpacing: _adaptiveLetterSpacing(10)),
     );
   } else if (size is WindowCompact) {
     return TextTheme(
-      displayLarge: TextStyle(fontSize: 52, letterSpacing: _adaptiveLetterSpacing(52)),
-      displayMedium: TextStyle(fontSize: 44, letterSpacing: _adaptiveLetterSpacing(44)),
-      displaySmall: TextStyle(fontSize: 36, letterSpacing: _adaptiveLetterSpacing(36)),
+      displayLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 52, letterSpacing: _adaptiveLetterSpacing(52)),
+      displayMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 44, letterSpacing: _adaptiveLetterSpacing(44)),
+      displaySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 36, letterSpacing: _adaptiveLetterSpacing(36)),
 
-      headlineLarge: TextStyle(fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
-      headlineMedium: TextStyle(fontSize: 28, letterSpacing: _adaptiveLetterSpacing(28)),
-      headlineSmall: TextStyle(fontSize: 24, letterSpacing: _adaptiveLetterSpacing(24)),
+      headlineLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
+      headlineMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 28, letterSpacing: _adaptiveLetterSpacing(28)),
+      headlineSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 24, letterSpacing: _adaptiveLetterSpacing(24)),
 
-      titleLarge: TextStyle(fontSize: 26, letterSpacing: _adaptiveLetterSpacing(26)),
-      titleMedium: TextStyle(fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
-      titleSmall: TextStyle(fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
+      titleLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 26, letterSpacing: _adaptiveLetterSpacing(26)),
+      titleMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
+      titleSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
 
-      labelLarge: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
-      labelMedium: TextStyle(fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
-      labelSmall: TextStyle(fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
+      labelLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      labelMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
+      labelSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
 
-      bodyLarge: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
-      bodyMedium: TextStyle(fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
-      bodySmall: TextStyle(fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
+      bodyLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      bodyMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
+      bodySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 12, letterSpacing: _adaptiveLetterSpacing(12)),
     );
   } else if (size is WindowMedium) {
     return TextTheme(
-      displayLarge: TextStyle(fontSize: 56, letterSpacing: _adaptiveLetterSpacing(56)),
-      displayMedium: TextStyle(fontSize: 48, letterSpacing: _adaptiveLetterSpacing(48)),
-      displaySmall: TextStyle(fontSize: 40, letterSpacing: _adaptiveLetterSpacing(40)),
+      displayLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 56, letterSpacing: _adaptiveLetterSpacing(56)),
+      displayMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 48, letterSpacing: _adaptiveLetterSpacing(48)),
+      displaySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 40, letterSpacing: _adaptiveLetterSpacing(40)),
 
-      headlineLarge: TextStyle(fontSize: 36, letterSpacing: _adaptiveLetterSpacing(36)),
-      headlineMedium: TextStyle(fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
-      headlineSmall: TextStyle(fontSize: 28, letterSpacing: _adaptiveLetterSpacing(28)),
+      headlineLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 36, letterSpacing: _adaptiveLetterSpacing(36)),
+      headlineMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
+      headlineSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 28, letterSpacing: _adaptiveLetterSpacing(28)),
 
-      titleLarge: TextStyle(fontSize: 30, letterSpacing: _adaptiveLetterSpacing(30)),
-      titleMedium: TextStyle(fontSize: 22, letterSpacing: _adaptiveLetterSpacing(22)),
-      titleSmall: TextStyle(fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
+      titleLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 30, letterSpacing: _adaptiveLetterSpacing(30)),
+      titleMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 22, letterSpacing: _adaptiveLetterSpacing(22)),
+      titleSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
 
-      labelLarge: TextStyle(fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
-      labelMedium: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
-      labelSmall: TextStyle(fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
+      labelLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
+      labelMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      labelSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
 
-      bodyLarge: TextStyle(fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
-      bodyMedium: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
-      bodySmall: TextStyle(fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
+      bodyLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
+      bodyMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      bodySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 14, letterSpacing: _adaptiveLetterSpacing(14)),
     );
   } else {
     // WindowLarge
     return TextTheme(
-      displayLarge: TextStyle(fontSize: 60, letterSpacing: _adaptiveLetterSpacing(60)),
-      displayMedium: TextStyle(fontSize: 52, letterSpacing: _adaptiveLetterSpacing(52)),
-      displaySmall: TextStyle(fontSize: 44, letterSpacing: _adaptiveLetterSpacing(44)),
+      displayLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 60, letterSpacing: _adaptiveLetterSpacing(60)),
+      displayMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 52, letterSpacing: _adaptiveLetterSpacing(52)),
+      displaySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w900, fontSize: 44, letterSpacing: _adaptiveLetterSpacing(44)),
 
-      headlineLarge: TextStyle(fontSize: 40, letterSpacing: _adaptiveLetterSpacing(40)),
-      headlineMedium: TextStyle(fontSize: 36, letterSpacing: _adaptiveLetterSpacing(36)),
-      headlineSmall: TextStyle(fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
+      headlineLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 40, letterSpacing: _adaptiveLetterSpacing(40)),
+      headlineMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 36, letterSpacing: _adaptiveLetterSpacing(36)),
+      headlineSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 32, letterSpacing: _adaptiveLetterSpacing(32)),
 
-      titleLarge: TextStyle(fontSize: 39, letterSpacing: _adaptiveLetterSpacing(39)),
-      titleMedium: TextStyle(fontSize: 25, letterSpacing: _adaptiveLetterSpacing(25)),
-      titleSmall: TextStyle(fontSize: 22, letterSpacing: _adaptiveLetterSpacing(22)),
+      titleLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 39, letterSpacing: _adaptiveLetterSpacing(39)),
+      titleMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 25, letterSpacing: _adaptiveLetterSpacing(25)),
+      titleSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 22, letterSpacing: _adaptiveLetterSpacing(22)),
 
-      labelLarge: TextStyle(fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
-      labelMedium: TextStyle(fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
-      labelSmall: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      labelLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w700, fontSize: 20, letterSpacing: _adaptiveLetterSpacing(20)),
+      labelMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 18, letterSpacing: _adaptiveLetterSpacing(18)),
+      labelSmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
 
-      bodyLarge: TextStyle(fontSize: 26, letterSpacing: _adaptiveLetterSpacing(26)),
-      bodyMedium: TextStyle(fontSize: 29, letterSpacing: _adaptiveLetterSpacing(29)),
-      bodySmall: TextStyle(fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
+      bodyLarge: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 26, letterSpacing: _adaptiveLetterSpacing(26)),
+      bodyMedium: TextStyle(fontFamily: lato, fontWeight: FontWeight.w400, fontSize: 29, letterSpacing: _adaptiveLetterSpacing(29)),
+      bodySmall: TextStyle(fontFamily: lato, fontWeight: FontWeight.w300, fontSize: 16, letterSpacing: _adaptiveLetterSpacing(16)),
     );
   }
 }
 
 double _adaptiveLetterSpacing(double fontSize) {
-  if (fontSize <= 16) return 0.1 * fontSize;
-  if (fontSize <= 24) return 0.25 * fontSize;
-  if (fontSize <= 32) return 0.32 * fontSize;
-  return 0.5 * fontSize;
+  // Use a sensible, standard formula for letter spacing
+  if (fontSize <= 14) return 0.2;
+  if (fontSize <= 20) return 0.15;
+  if (fontSize <= 28) return 0.1;
+  return 0.05;
 }
