@@ -4,7 +4,7 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 class FlutterSecureStorageAdapter implements IStorageKeyValue {
   final FlutterSecureStorage _secureStorage;
 
-  FlutterSecureStorageAdapter({FlutterSecureStorage? secureStorage})
+  const FlutterSecureStorageAdapter({FlutterSecureStorage? secureStorage})
       : _secureStorage = secureStorage ?? const FlutterSecureStorage();
 
   @override
@@ -24,7 +24,5 @@ class FlutterSecureStorageAdapter implements IStorageKeyValue {
   }
 
   @override
-  Future<void> clear() async {
-    await _secureStorage.deleteAll();
-  }
+  Future<void> clear() => _secureStorage.deleteAll();
 }
